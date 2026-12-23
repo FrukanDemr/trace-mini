@@ -1,0 +1,10 @@
+.git
+.venv
+__pycache__
+*.py[cod]
+data
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+*.zip
+trace-mini-preview.png
