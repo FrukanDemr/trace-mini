@@ -1,0 +1,2 @@
+grpcio==1.86.1
+opentelemetry-proto==1.46.2
